@@ -7,7 +7,7 @@ export const env = z
     KEY: z.string().default(""),
     PORT: z
       .string()
-      .default("5001")
+      .default("3000")
       .transform((e) => Number(e)),
     WEBHOOK_BASE_URL: z.string().optional(),
   })
